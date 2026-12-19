@@ -49,5 +49,7 @@ open(folder + "/version.xml", "w").write('<?xml version="1.0" encoding="utf-8"?>
 PY
 [ -d skins ] || python3 tools/make_tui.py
 cp -r skins/. "$FOLDER/Plugin Skins/"
+# Sounds mode tile + Track Edit icon (MPC Plugin SDK 1.2, docs/plugin-images.md): browser_images/ -> Plugin Skins/browser_images/
+if [ -d browser_images ]; then mkdir -p "$FOLDER/Plugin Skins/browser_images"; cp browser_images/*.png "$FOLDER/Plugin Skins/browser_images/"; fi
 python3 "$SDK/tools/validate.py" "$FOLDER" || true
 echo "built: $FOLDER"
