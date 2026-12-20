@@ -34,5 +34,19 @@
   "device": "MPC Live III",
   "firmware": "MPC OS 3.10",
   "date": "2026-11-11"
+ },
+ {
+  "version": "2.0.1",
+  "device": "Akai Force",
+  "firmware": "MPC OS 3.9.1",
+  "date": "2026-12-20",
+  "note": "Icon-only release (Sounds mode tile and Track Edit icon): same plugin files as 2.0.0, tested on this device on 2026-11-11."
+ },
+ {
+  "version": "2.0.1",
+  "device": "MPC Live III (Gen2)",
+  "firmware": "MPC OS 3.10",
+  "date": "2026-12-20",
+  "note": "Icon-only release (Sounds mode tile and Track Edit icon): same plugin files as 2.0.0, tested on this device on 2026-11-11."
  }
 ]
